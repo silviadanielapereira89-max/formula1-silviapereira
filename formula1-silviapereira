@@ -1,0 +1,32 @@
+#include <iostream>
+
+int main() {
+    
+    int nVoltas;
+    std::cout << "Insira o numero de voltas: ";
+    std::cin >> nVoltas;
+    
+    
+    int tempos[nVoltas];
+    
+    for(int i = 0; i < nVoltas; i++){
+        std::cout << "Insira o tempo da "<< i+1 <<"ª volta: ";
+        std::cin >> tempos[i];
+    }
+    
+    int voltaR = 1;
+    int tempoR = tempos[0];
+    
+    for(int i = 1; i < nVoltas; i++){
+        
+        if(tempoR > tempos[i]){
+            tempoR = tempos[i];
+            voltaR = i+1;
+        }
+    }
+    
+    std::cout << "O tempo mais rápido foi de "<< tempoR << " segundos e foi na "<< voltaR <<"ª volta";
+    
+
+	return 0;
+}
